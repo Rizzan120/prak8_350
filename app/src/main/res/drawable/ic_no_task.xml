@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="96dp"
+    android:height="96dp"
+    android:viewportWidth="96"
+    android:viewportHeight="96">
+
+    <!-- Circle outline -->
+    <path
+        android:fillColor="#E0E0E0"
+        android:pathData="M48,12 A36,36 0 1,0 48,84 A36,36 0 1,0 48,12 Z M48,76 A28,28 0 1,1 48,20 A28,28 0 1,1 48,76 Z" />
+
+    <!-- Checkmark -->
+    <path
+        android:fillColor="#E0E0E0"
+        android:pathData="M38.7,50.4l-8.5,-8.5l5.7,-5.7l2.8,2.8l11.3,-11.3l5.7,5.7z" />
+
+    <!-- Even Bigger Plus sign, inside the circle -->
+    <path
+        android:fillColor="#E0E0E0"
+        android:pathData="M64,56 h-10 v-4 h10 v-10 h4 v10 h10 v4 h-10 v10 h-4z" />
+</vector>

@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "670922056610",
+    "firebase_url": "https://prak8-7792a-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "prak8-7792a",
+    "storage_bucket": "prak8-7792a.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:670922056610:android:5d4a1106abb3528c03c8fb",
+        "android_client_info": {
+          "package_name": "com.bvr.prak8_350"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB4kGvmYR2TtgcwO9_T-k-uGBAlxiG1tL8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
